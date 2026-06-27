@@ -1,0 +1,29 @@
+Edge Gallery — Mobile Actions Fork
+Copyright 2026 the fork authors
+
+This product is a fork of Google AI Edge Gallery
+(https://github.com/google-ai-edge/gallery), licensed under the Apache
+License, Version 2.0. The upstream copyright and license headers are
+preserved in every original source file.
+
+   Copyright 2024-2026 Google LLC
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+       http://www.apache.org/licenses/LICENSE-2.0
+
+Modifications added in this fork are limited to:
+  * Expansion of the `display-settings` skill (formerly a brightness-only
+    demo) into a multi-intent device-control skill: brightness, screen
+    timeout, dark mode, font size, app-notification settings deep-link,
+    Wi-Fi, Bluetooth, and mobile data.
+  * Optional silent toggle of Wi-Fi, Bluetooth and mobile data via the
+    Shizuku service (https://shizuku.rikka.app). This integration is purely
+    runtime — Shizuku itself is *not* bundled.
+
+These modifications are also released under the Apache License, Version 2.0.
+
+Third-party components used at runtime (transitively via Gradle):
+  * Shizuku API & Provider (dev.rikka.shizuku) — Apache 2.0
+  * All other dependencies declared in Android/src/gradle/libs.versions.toml,
+    each under their respective open-source licenses.

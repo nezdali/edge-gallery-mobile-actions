@@ -1,0 +1,43 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# Android / Gradle
+.gradle/
+build/
+captures/
+.cxx/
+.kotlin/
+local.properties
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+
+# Build outputs and caches
+**/build/
+**/.gradle/
+**/.cxx/
+**/.kotlin/
+**/kspCaches/
+**/generated/
+**/intermediates/
+**/outputs/
+**/tmp/
+
+# Firebase / signing (do not commit)
+google-services.json
+**/google-services.json
+firebase-app-distribution.json
+
+# Logs
+*.log
+
+# Python / scripts (if any)
+__pycache__/
+*.pyc
